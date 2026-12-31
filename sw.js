@@ -1,4 +1,4 @@
-const CACHE = 'maquina-v13';
+const CACHE = 'maquina-v15';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html'])));
 });
